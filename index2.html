@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hanh Ho | Operations Manager & Program Coordinator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            lightest: '#f8fafc', 
+                            lightBlue: '#e2e8f0', 
+                            blue: '#334155', 
+                            darkBlue: '#1e293b', 
+                            deepBlue: '#0f172a', 
+                            orange: '#f97316', 
+                            darkOrange: '#ea580c', 
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f8fafc; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        
+        .bg-grid {
+            background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        .gradient-border {
+            position: relative;
+            background: #fff;
+            border-radius: 1rem;
+        }
+        .gradient-border::before {
+            content: "";
+            position: absolute;
+            inset: -2px;
+            background: linear-gradient(45deg, #f97316, #334155, #0f172a);
+            border-radius: 1.1rem;
+            z-index: -1;
+            opacity: 0.3;
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-700 antialiased bg-white selection:bg-brand-orange selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md z-50 transition-all border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0">
+                    <a href="#home" class="text-2xl font-extrabold text-brand-deepBlue tracking-tight">
+                        HANH<span class="text-brand-orange">HO</span>
+                    </a>
+                </div>
+                <div class="hidden lg:flex space-x-10 items-center">
+                    <a href="#about" class="text-slate-500 hover:text-brand-orange transition-colors font-semibold text-sm uppercase tracking-widest">Giới thiệu</a>
+                    <a href="#experience" class="text-slate-500 hover:text-brand-orange transition-colors font-semibold text-sm uppercase tracking-widest">Kinh nghiệm</a>
+                    <a href="#skills" class="text-slate-500 hover:text-brand-orange transition-colors font-semibold text-sm uppercase tracking-widest">Kỹ năng</a>
+                    <a href="#contact" class="px-6 py-2.5 bg-brand-deepBlue text-white rounded-full hover:bg-brand-orange transition-all font-bold text-sm shadow-xl">LIÊN HỆ</a>
+                </div>
+                <button id="mobile-menu-btn" class="lg:hidden text-brand-deepBlue">
+                    <i data-lucide="menu" class="h-6 w-6"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 p-6 space-y-4 shadow-xl">
+            <a href="#about" class="block font-bold text-slate-600">Giới thiệu</a>
+            <a href="#experience" class="block font-bold text-slate-600">Kinh nghiệm</a>
+            <a href="#skills" class="block font-bold text-slate-600">Kỹ năng</a>
+            <a href="#contact" class="block font-bold text-brand-orange">Liên hệ</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-44 pb-32 bg-white bg-grid overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 relative">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center px-4 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-slate-600 font-bold text-xs uppercase tracking-widest mb-8">
+                    <span class="flex h-2 w-2 rounded-full bg-brand-orange mr-3 animate-pulse"></span>
+                    Operations Manager & Program Coordinator
+                </div>
+                <h1 class="text-5xl md:text-7xl font-black text-brand-deepBlue mb-8 leading-[1.1]">
+                    Tối ưu vận hành <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-orange-400">Nâng tầm giáo dục.</span>
+                </h1>
+                <p class="text-xl text-slate-500 mb-10 leading-relaxed max-w-2xl">
+                    Với hơn 20 năm kinh nghiệm, tôi giúp các tổ chức giáo dục và trung tâm đào tạo xây dựng quy trình vận hành tinh gọn, quản lý đội ngũ giáo viên và tối ưu trải nghiệm học viên.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-5">
+                    <a href="#contact" class="flex items-center justify-center bg-brand-orange text-white px-10 py-5 rounded-2xl font-extrabold text-lg hover:bg-brand-darkOrange transition-all shadow-2xl shadow-brand-orange/30">
+                        Hợp tác cùng tôi
+                        <i data-lucide="arrow-right" class="ml-2 w-5 h-5"></i>
+                    </a>
+                    <a href="#experience" class="flex items-center justify-center bg-white text-brand-deepBlue border-2 border-slate-200 px-10 py-5 rounded-2xl font-extrabold text-lg hover:border-brand-deepBlue transition-all">
+                        Xem kinh nghiệm
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Summary -->
+    <section id="about" class="py-24 bg-slate-50 border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div class="space-y-8">
+                    <h2 class="text-4xl font-black text-brand-deepBlue">Hơn 20 năm gắn bó với ngành giáo dục.</h2>
+                    <p class="text-lg text-slate-600 leading-relaxed">
+                        Hành trình của tôi bắt đầu từ việc giảng dạy tiếng Anh trực tiếp đến quản lý vận hành các chương trình quy mô lớn. Tôi hiểu rõ những khó khăn của một trung tâm giáo dục trong việc kết nối giữa nhà trường, giáo viên và gia đình.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                            <div class="text-3xl font-black text-brand-orange mb-1">9,000+</div>
+                            <div class="text-sm font-bold text-slate-500 uppercase tracking-wide">Học viên</div>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                            <div class="text-3xl font-black text-brand-orange mb-1">80+</div>
+                            <div class="text-sm font-bold text-slate-500 uppercase tracking-wide">Trường liên kết</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-brand-deepBlue p-12 rounded-[2rem] text-white relative overflow-hidden">
+                    <i data-lucide="quote" class="absolute top-10 right-10 w-20 h-20 text-white/5"></i>
+                    <h3 class="text-2xl font-bold mb-6 text-orange-400 italic">Giá trị cốt lõi</h3>
+                    <p class="text-xl leading-relaxed text-slate-300">
+                        "Tôi không chỉ quản lý công việc, tôi xây dựng hệ thống để đội ngũ của bạn có thể làm việc hiệu quả nhất. Tiết kiệm <span class="text-white font-bold">30-50% thời gian</span> quản lý tác vụ thủ công là mục tiêu tôi luôn hướng tới."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Experience -->
+    <section id="experience" class="py-32 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-xs font-black text-brand-orange uppercase tracking-[0.3em] mb-4">Lộ trình nghề nghiệp</h2>
+                <h3 class="text-4xl font-black text-brand-deepBlue">Kinh nghiệm thực chiến</h3>
+            </div>
+
+            <div class="space-y-20 relative">
+                <!-- Vertical Line -->
+                <div class="absolute left-0 md:left-1/2 top-0 bottom-0 w-px bg-slate-200 md:-ml-px"></div>
+
+                <!-- Item 1 -->
+                <div class="relative flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/2 md:pr-12 md:text-right mb-8 md:mb-0">
+                        <div class="text-brand-orange font-black text-sm mb-2">2020 — HIỆN TẠI</div>
+                        <h4 class="text-2xl font-black text-brand-deepBlue mb-3">Điều phối vận hành (Operations Coordinator)</h4>
+                        <p class="text-slate-500">YES English School | Quản lý trung tâm với 180+ học viên, điều phối lịch trình cho 8 giáo viên.</p>
+                    </div>
+                    <div class="absolute left-0 md:left-1/2 w-4 h-4 rounded-full bg-brand-deepBlue border-4 border-white md:-ml-2 shadow-lg"></div>
+                    <div class="md:w-1/2 md:pl-12">
+                        <ul class="space-y-2 text-sm text-slate-600">
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-brand-orange"></i> Quản lý hồ sơ học tập & điểm số</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-brand-orange"></i> Tối ưu hóa kênh liên lạc Phụ huynh</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-brand-orange"></i> Vận hành lớp học trực tuyến (Classin)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="relative flex flex-col md:flex-row-reverse items-center">
+                    <div class="md:w-1/2 md:pl-12 mb-8 md:mb-0">
+                        <div class="text-brand-orange font-black text-sm mb-2">DỰ ÁN TRỌNG ĐIỂM</div>
+                        <h4 class="text-2xl font-black text-brand-deepBlue mb-3">Điều phối chương trình tiếng Anh mầm non</h4>
+                        <p class="text-slate-500">Quản lý mạng lưới 80 trường liên kết, 9,000 học sinh và 40+ giáo viên Việt Nam & Quốc tế.</p>
+                    </div>
+                    <div class="absolute left-0 md:left-1/2 w-4 h-4 rounded-full bg-brand-deepBlue border-4 border-white md:-ml-2 shadow-lg"></div>
+                    <div class="md:w-1/2 md:pr-12 md:text-right">
+                        <ul class="space-y-2 text-sm text-slate-600">
+                            <li class="flex items-center md:justify-end">Điều phối nhân sự quy mô lớn <i data-lucide="check" class="w-4 h-4 ml-2 text-brand-orange"></i></li>
+                            <li class="flex items-center md:justify-end">Quản trị logistics tài liệu học tập <i data-lucide="check" class="w-4 h-4 ml-2 text-brand-orange"></i></li>
+                            <li class="flex items-center md:justify-end">Duy trì tiêu chuẩn chất lượng giảng dạy <i data-lucide="check" class="w-4 h-4 ml-2 text-brand-orange"></i></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="relative flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/2 md:pr-12 md:text-right mb-8 md:mb-0">
+                        <div class="text-brand-orange font-black text-sm mb-2">2004 — 2020</div>
+                        <h4 class="text-2xl font-black text-brand-deepBlue mb-3">Giảng dạy & Phát triển học liệu</h4>
+                        <p class="text-slate-500">Thiết kế chương trình Phonics, trực tiếp giảng dạy và theo dõi lộ trình phát triển của hàng ngàn học viên nhí.</p>
+                    </div>
+                    <div class="absolute left-0 md:left-1/2 w-4 h-4 rounded-full bg-brand-deepBlue border-4 border-white md:-ml-2 shadow-lg"></div>
+                    <div class="md:w-1/2 md:pl-12">
+                        <p class="text-sm text-slate-500 leading-relaxed italic border-l-2 border-slate-100 pl-4">"Nền tảng sư phạm vững chắc giúp tôi hiểu sâu sắc nhu cầu của cả giáo viên và người học, từ đó xây dựng hệ thống quản lý thực tế hơn."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Tools (Abstract Grid) -->
+    <section id="skills" class="py-32 bg-brand-deepBlue text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col lg:flex-row gap-20">
+                <div class="lg:w-1/3">
+                    <h2 class="text-xs font-black text-brand-orange uppercase tracking-[0.3em] mb-4">Năng lực & Công cụ</h2>
+                    <h3 class="text-4xl font-black mb-6">Hệ sinh thái kỹ năng.</h3>
+                    <p class="text-slate-400 leading-relaxed">Kết hợp giữa tư duy quy trình truyền thống và các công cụ quản lý hiện đại để đạt hiệu quả cao nhất.</p>
+                </div>
+                <div class="lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="p-8 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
+                        <i data-lucide="users" class="w-10 h-10 text-brand-orange mb-6"></i>
+                        <h4 class="text-xl font-bold mb-4">Quản lý đội ngũ</h4>
+                        <p class="text-sm text-slate-400">Tuyển dụng, đào tạo, sắp xếp lịch trình và hỗ trợ giáo viên chuyên nghiệp.</p>
+                    </div>
+                    <div class="p-8 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
+                        <i data-lucide="database" class="w-10 h-10 text-brand-orange mb-6"></i>
+                        <h4 class="text-xl font-bold mb-4">Dữ liệu & Báo cáo</h4>
+                        <p class="text-sm text-slate-400">Sử dụng Google Workspace (Sheets, Apps Script) để theo dõi tiến độ học viên tự động.</p>
+                    </div>
+                    <div class="p-8 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
+                        <i data-lucide="layout" class="w-10 h-10 text-brand-orange mb-6"></i>
+                        <h4 class="text-xl font-bold mb-4">E-Learning Systems</h4>
+                        <p class="text-sm text-slate-400">Thành thạo Classin, Zoom, Google Classroom và các nền tảng LMS phổ biến.</p>
+                    </div>
+                    <div class="p-8 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
+                        <i data-lucide="message-square" class="w-10 h-10 text-brand-orange mb-6"></i>
+                        <h4 class="text-xl font-bold mb-4">Giao tiếp khách hàng</h4>
+                        <p class="text-sm text-slate-400">Kỹ năng xử lý tình huống và xây dựng mối quan hệ bền vững với Phụ huynh & Nhà trường.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section id="contact" class="py-32 bg-white text-center">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-5xl md:text-6xl font-black text-brand-deepBlue mb-8 tracking-tighter">Bạn cần một hệ thống vận hành tốt hơn?</h2>
+            <p class="text-xl text-slate-500 mb-12">Hãy thảo luận về cách tôi có thể giúp chương trình giáo dục của bạn hoạt động trơn tru hơn.</p>
+            
+            <div class="flex flex-col items-center gap-6">
+                <a href="mailto:hohonghanh.pt@gmail.com" class="text-3xl md:text-4xl font-bold text-brand-deepBlue hover:text-brand-orange transition-colors border-b-4 border-slate-100 hover:border-brand-orange pb-2">
+                    hohonghanh.pt@gmail.com
+                </a>
+                <div class="flex items-center gap-4 text-xl font-bold text-slate-400">
+                    <i data-lucide="phone" class="w-6 h-6"></i>
+                    +84 903 440 118
+                </div>
+            </div>
+
+            <div class="mt-32 pt-12 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="text-2xl font-black text-brand-deepBlue tracking-tighter">
+                    HANH<span class="text-brand-orange">HO</span>
+                </div>
+                <div class="text-sm font-bold text-slate-400 uppercase tracking-widest">
+                    &copy; 2024 PORTFOLIO. ALL RIGHTS RESERVED.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        lucide.createIcons();
+
+        // Mobile menu toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.onclick = () => menu.classList.toggle('hidden');
+        menu.onclick = () => menu.classList.add('hidden');
+
+        // Nav scroll shadow
+        window.onscroll = () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-xl', 'py-1');
+            } else {
+                nav.classList.remove('shadow-xl', 'py-1');
+            }
+        };
+    </script>
+</body>
+</html>
